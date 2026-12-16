@@ -1,0 +1,13 @@
+{
+  "name": "agent-skills",
+  "owner": {
+    "name": "kingrea"
+  },
+  "plugins": [
+    {
+      "name": "planning",
+      "description": "Skills for writing plans, breaking them into beads, writing each bead, and orchestrating agents over the result.",
+      "source": "./"
+    }
+  ]
+}
