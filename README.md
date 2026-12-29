@@ -14,12 +14,12 @@ Four skills for planning work and handing it to coding agents, and one for audit
 
 ```
 /plugin marketplace add kingrea/agent-skills
-/plugin install planning@agent-skills
+/plugin install planning@kingrea-agent-skills
 ```
 
 To install from a local clone instead, give its path to `marketplace add`.
 
-The skills then appear as `planning:plan-writing`, `planning:beads-writing` and so on. To pick up later changes, run `/plugin marketplace update agent-skills`.
+The skills then appear as `planning:plan-writing`, `planning:beads-writing` and so on. To pick up later changes, run `/plugin marketplace update kingrea-agent-skills`.
 
 ## Install in other agents
 

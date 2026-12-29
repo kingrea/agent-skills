@@ -1,6 +1,6 @@
 ---
 name: disclosure-audit
-description: Audit an existing screen (a dashboard, settings page, admin panel or other technical interface) for information that has not earned its place, and recommend what to cut, merge, quieten, show on request or move behind an action. Use this whenever the user says a page feels cluttered, busy, noisy or overwhelming, asks what can be removed, hidden or simplified on a screen, mentions progressive disclosure, details on demand, redundant warnings, too many badges or alerts, or "too much information", even if they never say "audit". It is subtractive only: it does not propose styling or layouts, and it is not an accessibility review or a general design critique.
+description: 'Audit an existing screen (a dashboard, settings page, admin panel or other technical interface) for information that has not earned its place, and recommend what to cut, merge, quieten, show on request or move behind an action. Use this whenever the user says a page feels cluttered, busy, noisy or overwhelming, asks what can be removed, hidden or simplified on a screen, mentions progressive disclosure, details on demand, redundant warnings, too many badges or alerts, or "too much information", even if they never say "audit". It is subtractive only: it does not propose styling or layouts, and it is not an accessibility review or a general design critique.'
 ---
 
 # Disclosure audit
