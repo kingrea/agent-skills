@@ -1,6 +1,6 @@
 # agent-skills
 
-Four skills for planning work and handing it to coding agents. They live in `skills/`, one folder each, in the standard `SKILL.md` format, so Claude Code and other agents can use the same files.
+Four skills for planning work and handing it to coding agents, and one for auditing cluttered screens. They live in `skills/`, one folder each, in the standard `SKILL.md` format, so Claude Code and other agents can use the same files.
 
 | Skill | Use it when |
 |---|---|
@@ -8,6 +8,7 @@ Four skills for planning work and handing it to coding agents. They live in `ski
 | `plan-decomposition-into-beads` | Turning a plan into a dependency graph of beads |
 | `beads-writing` | Writing one bead so an agent with no other context can do it |
 | `beads-orchestrate` | Running subagents over an epic's beads |
+| `disclosure-audit` | Working out what to cut, merge or hide on a cluttered screen |
 
 ## Install in Claude Code
 

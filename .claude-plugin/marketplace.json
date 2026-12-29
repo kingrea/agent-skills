@@ -6,7 +6,7 @@
   "plugins": [
     {
       "name": "planning",
-      "description": "Skills for writing plans, breaking them into beads, writing each bead, and orchestrating agents over the result.",
+      "description": "Skills for writing plans, breaking them into beads, writing each bead, and orchestrating agents over the result, plus an audit for cluttered screens.",
       "source": "./"
     }
   ]
